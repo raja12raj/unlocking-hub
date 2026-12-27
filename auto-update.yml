@@ -1,0 +1,40 @@
+name: Auto-Update FRP Tool Support
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run auto-updater scraper
+        run: python scripts/updater.py
+
+      - name: Commit updated data if changed
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "frpmatrix-bot"
+            git config user.email "bot@frpmatrix.local"
+            git add data/
+            git commit -m "chore(data): auto-update FRP tool support [skip ci]"
+            git push
+          else
+            echo "No new model updates found."
+          fi

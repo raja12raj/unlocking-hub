@@ -1,0 +1,98 @@
+[
+  {
+    "date": "2026-12-27",
+    "tool": "unlocktool",
+    "modelId": "samsung-galaxy-a15-5g",
+    "title": "Samsung Galaxy A15 5G (SM-A156B/E/U) BIT U5 FRP",
+    "tag": "NEW",
+    "note": "Added latest 2026 security patch BROM & Download Mode FRP support."
+  },
+  {
+    "date": "2026-12-27",
+    "tool": "amt",
+    "modelId": "vivo-y28-5g",
+    "title": "Vivo Y28 5G (V2315) Preloader V6 Auth",
+    "tag": "UPDATE",
+    "note": "Fixed auth bypass for FuntouchOS 15 late-2026 security patch."
+  },
+  {
+    "date": "2026-12-27",
+    "tool": "amt",
+    "modelId": "oppo-a3x-5g",
+    "title": "Oppo A3x 5G (CPH2681) FRP & Demo Remove",
+    "tag": "NEW",
+    "note": "One-click Oplus Preloader V6 support added."
+  },
+  {
+    "date": "2026-12-27",
+    "tool": "cheetah-tool",
+    "modelId": "samsung-galaxy-a15-5g",
+    "title": "Galaxy A15 5G KG & FRP Server Update",
+    "tag": "UPDATE",
+    "note": "Added instant server FRP & KG unlock for U5 binary."
+  },
+  {
+    "date": "2026-12-27",
+    "tool": "unlocktool",
+    "modelId": "xiaomi-redmi-note-13-pro",
+    "title": "Redmi Note 13 Pro 5G HyperOS 2 Sideload FRP",
+    "tag": "UPDATE",
+    "note": "Updated Mi Assistant sideload method + EDL auth loader."
+  },
+  {
+    "date": "2026-12-27",
+    "tool": "unlocktool",
+    "modelId": "poco-x6-pro",
+    "title": "POCO X6 Pro 5G MTK V6 Mi Account & FRP",
+    "tag": "UPDATE",
+    "note": "Improved HyperOS 2 preloader handshake."
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "chimera-tool",
+    "modelId": "samsung-galaxy-s24-ultra",
+    "title": "Galaxy S24 Ultra (SM-S928B/U) U4 EDL FRP",
+    "tag": "NEW",
+    "note": "Added binary U4 support for Qualcomm Snapdragon 8 Gen 3."
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "tsm-tool",
+    "modelId": "tecno-spark-20",
+    "title": "Tecno Spark 20 (KJ5) MDM Anti-Crack & FRP",
+    "tag": "UPDATE",
+    "note": "Direct Transsion preloader auth without test point."
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "pandora",
+    "modelId": "infinix-note-40-pro",
+    "title": "Infinix Note 40 Pro 5G (X6851) BROM Support",
+    "tag": "NEW",
+    "note": "Full FRP, factory reset, and partition read/write."
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "dft-pro",
+    "modelId": "xiaomi-redmi-13c",
+    "title": "Redmi 13C MTK V6 IMEI & FRP Fix",
+    "tag": "UPDATE",
+    "note": "Updated loader for latest MIUI/HyperOS builds."
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "mdm-fix-tool",
+    "modelId": "motorola-g54-5g",
+    "title": "Moto G54 5G MDM & FRP Fastboot Bypass",
+    "tag": "NEW",
+    "note": "Added Android 15 patch support via Fastboot/ADB."
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "android-utility",
+    "modelId": "itel-a70",
+    "title": "Itel A70 (A665L) Unisoc T603 Free FRP",
+    "tag": "UPDATE",
+    "note": "Updated force-boot exploit for Android 14 Go."
+  }
+]

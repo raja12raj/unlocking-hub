@@ -1,0 +1,434 @@
+[
+  {
+    "id": "samsung-galaxy-a15-5g",
+    "brand": "Samsung",
+    "model": "Galaxy A15 5G",
+    "codes": ["SM-A156B", "SM-A156E", "SM-A156U", "SM-A156M"],
+    "cpu": "MediaTek Dimensity 6100+",
+    "chipsetFamily": "MediaTek",
+    "android": "Android 14 / 15",
+    "trending": true,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U5", "method": "BROM / Download Mode (2026 patch)", "updated": "2026-12-27" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "U1-U5", "method": "Preloader / MTP ADB", "updated": "2026-12-26" },
+      { "tool": "chimera-tool", "source": "list", "ops": ["FRP", "Flash", "KG"], "bit": "U1-U5", "method": "EUB / BROM Direct", "updated": "2026-12-26" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset"], "bit": "U1-U4", "method": "MTK Preloader V6", "updated": "2026-12-27" },
+      { "tool": "cheetah-tool", "source": "list", "ops": ["FRP", "Reset", "KG"], "bit": "U1-U5", "method": "Server / Preloader", "updated": "2026-12-27" },
+      { "tool": "samfw-tool", "source": "changelog", "ops": ["FRP", "CSC"], "bit": "U1-U3", "method": "Test Mode *#0*# (Old Patch)", "updated": "2026-12-20" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U5", "method": "MTK Auth Bypass", "updated": "2026-12-26" },
+      { "tool": "mdm-fix-tool", "source": "list", "ops": ["FRP", "MDM", "KG"], "bit": "U1-U5", "method": "QR / ADB / Server", "updated": "2026-12-26" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "U1-U4", "method": "MTK V6 Exploit", "updated": "2026-12-25" },
+      { "tool": "octoplus", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U5", "method": "Direct USB / Server", "updated": "2026-12-25" }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-a14-5g",
+    "brand": "Samsung",
+    "model": "Galaxy A14 5G",
+    "codes": ["SM-A146B", "SM-A146P", "SM-A146U", "SM-A146M"],
+    "cpu": "Exynos 1330 / Dimensity 700",
+    "chipsetFamily": "Exynos",
+    "android": "Android 13 / 14 / 15",
+    "trending": true,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U8", "method": "Exynos EUB / Test Mode", "updated": "2026-12-26" },
+      { "tool": "chimera-tool", "source": "list", "ops": ["FRP", "Flash", "IMEI", "KG"], "bit": "U1-U8", "method": "EUB Mode Direct", "updated": "2026-12-26" },
+      { "tool": "samfw-tool", "source": "changelog", "ops": ["FRP", "Flash", "CSC"], "bit": "U1-U6", "method": "ADB / Test Mode", "updated": "2026-12-24" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset", "KG"], "bit": "U1-U8", "method": "MTP / Server FRP", "updated": "2026-12-25" },
+      { "tool": "z3x", "source": "list", "ops": ["FRP", "Flash", "Network"], "bit": "U1-U7", "method": "Odin / Server Credits", "updated": "2026-12-23" },
+      { "tool": "octoplus", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U8", "method": "EUB / Server", "updated": "2026-12-25" },
+      { "tool": "cheetah-tool", "source": "list", "ops": ["FRP", "Reset", "IMEI"], "bit": "U1-U8", "method": "Download / EUB", "updated": "2026-12-26" },
+      { "tool": "android-utility", "source": "channel", "ops": ["FRP", "Reset", "BROM"], "bit": "U1-U6", "method": "Force BootROM / ADB", "updated": "2026-12-26" },
+      { "tool": "zeroknox", "source": "channel", "ops": ["FRP", "KG", "MDM"], "bit": "U1-U5", "method": "ADB Enable *#0*#", "updated": "2026-12-18" },
+      { "tool": "global-unlocker", "source": "list", "ops": ["FRP", "Network", "KG"], "bit": "U1-U8", "method": "Server Instant", "updated": "2026-12-25" }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-s24-ultra",
+    "brand": "Samsung",
+    "model": "Galaxy S24 Ultra",
+    "codes": ["SM-S928B", "SM-S928U", "SM-S928N", "SM-S928W"],
+    "cpu": "Snapdragon 8 Gen 3",
+    "chipsetFamily": "Qualcomm",
+    "android": "Android 14 / 15",
+    "trending": true,
+    "support": [
+      { "tool": "chimera-tool", "source": "changelog", "ops": ["FRP", "Flash", "KG"], "bit": "U1-U4", "method": "EDL / Server FRP", "updated": "2026-12-26" },
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Flash", "MDM"], "bit": "U1-U4", "method": "EDL 9008 (Test Point)", "updated": "2026-12-27" },
+      { "tool": "cheetah-tool", "source": "list", "ops": ["FRP", "KG"], "bit": "U1-U4", "method": "Server FRP Direct", "updated": "2026-12-26" },
+      { "tool": "galaxy-unlock", "source": "list", "ops": ["FRP", "Network", "KG"], "bit": "U1-U4", "method": "Server API Instant", "updated": "2026-12-25" },
+      { "tool": "global-unlocker", "source": "list", "ops": ["FRP", "Network"], "bit": "U1-U4", "method": "Server Credits", "updated": "2026-12-25" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "MDM"], "bit": "U1-U3", "method": "EDL Loader", "updated": "2026-12-24" },
+      { "tool": "samkey", "source": "list", "ops": ["CSC", "Network"], "bit": "U1-U4", "method": "Credits Direct", "updated": "2026-12-23" }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-a05s",
+    "brand": "Samsung",
+    "model": "Galaxy A05s",
+    "codes": ["SM-A057F", "SM-A057G", "SM-A057M"],
+    "cpu": "Snapdragon 680",
+    "chipsetFamily": "Qualcomm",
+    "android": "Android 13 / 14 / 15",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U7", "method": "EDL 9008 (Test Point)", "updated": "2026-12-26" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U7", "method": "Qualcomm EDL Loader", "updated": "2026-12-27" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset", "KG"], "bit": "U1-U7", "method": "EDL 9008 Direct", "updated": "2026-12-26" },
+      { "tool": "umt", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U6", "method": "QcFire EDL", "updated": "2026-12-25" },
+      { "tool": "hydra-tool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U6", "method": "Qualcomm Auto Loader", "updated": "2026-12-26" },
+      { "tool": "tfm-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "U1-U6", "method": "EDL Direct", "updated": "2026-12-26" },
+      { "tool": "eft-pro", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "U1-U6", "method": "EDL 9008", "updated": "2026-12-24" },
+      { "tool": "griffin-unlocker", "source": "changelog", "ops": ["FRP", "Reset", "MDM"], "bit": "U1-U7", "method": "EDL 9008 / Server", "updated": "2026-12-26" }
+    ]
+  },
+  {
+    "id": "xiaomi-redmi-note-13-pro",
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro 5G",
+    "codes": ["2312DRA50G", "2312DRA50I", "2312CRAD3C"],
+    "cpu": "Snapdragon 7s Gen 2",
+    "chipsetFamily": "Qualcomm",
+    "android": "HyperOS / Android 14 / 15",
+    "trending": true,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset", "Mi Account", "Flash"], "bit": "-", "method": "EDL Auth / Sideload Assistant", "updated": "2026-12-27" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset", "Mi Account"], "bit": "-", "method": "Sideload / EDL Server", "updated": "2026-12-27" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset", "IMEI", "Mi Account"], "bit": "-", "method": "Mi Assistant / EDL Auth", "updated": "2026-12-26" },
+      { "tool": "hydra-tool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "Qualcomm EDL", "updated": "2026-12-26" },
+      { "tool": "umt", "source": "changelog", "ops": ["FRP", "Reset", "Mi Account"], "bit": "-", "method": "QcFire Sideload", "updated": "2026-12-25" },
+      { "tool": "tft-unlock", "source": "changelog", "ops": ["FRP", "Reset", "Mi Account"], "bit": "-", "method": "Mi Assistant Mode", "updated": "2026-12-25" },
+      { "tool": "fenix-tool", "source": "list", "ops": ["FRP", "Mi Account"], "bit": "-", "method": "Server Auth", "updated": "2026-12-24" },
+      { "tool": "uat-pro", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "Sideload Mode", "updated": "2026-12-23" }
+    ]
+  },
+  {
+    "id": "xiaomi-redmi-13c",
+    "brand": "Xiaomi",
+    "model": "Redmi 13C",
+    "codes": ["23100RN82L", "23106RN0DA", "23108RN04Y"],
+    "cpu": "MediaTek Helio G85",
+    "chipsetFamily": "MediaTek",
+    "android": "MIUI 14 / HyperOS",
+    "trending": true,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "Mi Account", "Flash"], "bit": "-", "method": "BROM / Preloader Direct", "updated": "2026-12-26" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset", "IMEI", "Mi Account"], "bit": "-", "method": "MTK Preloader V6", "updated": "2026-12-26" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset", "Flash", "RPMB"], "bit": "-", "method": "BROM One-Click", "updated": "2026-12-26" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "MTK Direct", "updated": "2026-12-25" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset", "Mi Account"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-27" },
+      { "tool": "tr-tools-pro", "source": "list", "ops": ["FRP", "Reset", "IMEI"], "bit": "-", "method": "MTK BROM", "updated": "2026-12-24" },
+      { "tool": "android-utility", "source": "channel", "ops": ["FRP", "Reset", "BROM"], "bit": "-", "method": "Free MTK Bypass", "updated": "2026-12-26" },
+      { "tool": "infinity-cm2", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "CM2MT2", "updated": "2026-12-22" }
+    ]
+  },
+  {
+    "id": "vivo-y28-5g",
+    "brand": "Vivo",
+    "model": "Y28 5G",
+    "codes": ["V2315", "V2352"],
+    "cpu": "MediaTek Dimensity 6020",
+    "chipsetFamily": "MediaTek",
+    "android": "FuntouchOS 14 / 15",
+    "trending": true,
+    "support": [
+      { "tool": "amt", "source": "changelog", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "Preloader V6 Auth (2026 Patch)", "updated": "2026-12-27" },
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "MTK Preloader New Sec", "updated": "2026-12-27" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Preloader Direct", "updated": "2026-12-26" },
+      { "tool": "tfm-tool", "source": "list", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "MTK V6 One-Click", "updated": "2026-12-26" },
+      { "tool": "umt", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "UMTv2 MTK", "updated": "2026-12-25" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-26" },
+      { "tool": "hydra-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "MTK Direct", "updated": "2026-12-25" }
+    ]
+  },
+  {
+    "id": "vivo-t2x-5g",
+    "brand": "Vivo",
+    "model": "T2x 5G",
+    "codes": ["V2253"],
+    "cpu": "MediaTek Dimensity 6020",
+    "chipsetFamily": "MediaTek",
+    "android": "Android 13 / 14 / 15",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "Preloader / BROM", "updated": "2026-12-25" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "MTK V6", "updated": "2026-12-26" },
+      { "tool": "tfm-tool", "source": "list", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-26" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Direct USB", "updated": "2026-12-24" },
+      { "tool": "cheetah-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Preloader", "updated": "2026-12-25" }
+    ]
+  },
+  {
+    "id": "oppo-a3x-5g",
+    "brand": "Oppo",
+    "model": "A3x 5G",
+    "codes": ["CPH2681", "PKD110"],
+    "cpu": "MediaTek Dimensity 6300",
+    "chipsetFamily": "MediaTek",
+    "android": "ColorOS 14 / 15",
+    "trending": true,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "MTK Preloader V6", "updated": "2026-12-27" },
+      { "tool": "amt", "source": "changelog", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "Oplus Preloader Auth", "updated": "2026-12-27" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "MTK Direct", "updated": "2026-12-26" },
+      { "tool": "tfm-tool", "source": "list", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "Oplus Flasher", "updated": "2026-12-26" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-26" }
+    ]
+  },
+  {
+    "id": "realme-c65-5g",
+    "brand": "Realme",
+    "model": "C65 5G",
+    "codes": ["RMX3997"],
+    "cpu": "MediaTek Dimensity 6300",
+    "chipsetFamily": "MediaTek",
+    "android": "Realme UI 5.0 / 6.0",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "Oplus MTK V6", "updated": "2026-12-26" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "Preloader One-Click", "updated": "2026-12-27" },
+      { "tool": "cheetah-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "MTK Auth", "updated": "2026-12-26" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "Preloader V6", "updated": "2026-12-25" },
+      { "tool": "tfm-tool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "Direct USB", "updated": "2026-12-26" }
+    ]
+  },
+  {
+    "id": "oneplus-nord-ce4",
+    "brand": "OnePlus",
+    "model": "Nord CE4",
+    "codes": ["CPH2613"],
+    "cpu": "Snapdragon 7 Gen 3",
+    "chipsetFamily": "Qualcomm",
+    "android": "OxygenOS 14 / 15",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "EDL Server Auth", "updated": "2026-12-26" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Oplus Qualcomm EDL", "updated": "2026-12-26" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Fastboot / EDL", "updated": "2026-12-25" },
+      { "tool": "chimera-tool", "source": "list", "ops": ["FRP", "Flash"], "bit": "-", "method": "EDL Direct", "updated": "2026-12-24" }
+    ]
+  },
+  {
+    "id": "motorola-g54-5g",
+    "brand": "Motorola",
+    "model": "Moto G54 5G",
+    "codes": ["XT2343-1", "XT2343-2"],
+    "cpu": "MediaTek Dimensity 7020",
+    "chipsetFamily": "MediaTek",
+    "android": "Android 13 / 14 / 15",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "BROM / Meta Mode", "updated": "2026-12-26" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "MTK Preloader", "updated": "2026-12-26" },
+      { "tool": "mdm-fix-tool", "source": "list", "ops": ["FRP", "MDM"], "bit": "-", "method": "Fastboot / ADB", "updated": "2026-12-26" },
+      { "tool": "sigmakey", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "MTK Direct", "updated": "2026-12-24" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset", "IMEI"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-25" },
+      { "tool": "griffin-unlocker", "source": "changelog", "ops": ["FRP", "MDM"], "bit": "-", "method": "Fastboot One-Click", "updated": "2026-12-26" },
+      { "tool": "octoplus", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Meta / Fastboot", "updated": "2026-12-24" }
+    ]
+  },
+  {
+    "id": "tecno-spark-20",
+    "brand": "Tecno",
+    "model": "Spark 20",
+    "codes": ["KJ5", "KJ5n"],
+    "cpu": "MediaTek Helio G85",
+    "chipsetFamily": "MediaTek",
+    "android": "HiOS 13 / 14",
+    "trending": true,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "Preloader / Anti-Crack", "updated": "2026-12-26" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "Transsion Preloader", "updated": "2026-12-26" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Transsion MTK Auth", "updated": "2026-12-27" },
+      { "tool": "mdm-fix-tool", "source": "list", "ops": ["FRP", "MDM"], "bit": "-", "method": "Anti-Crack Direct", "updated": "2026-12-26" },
+      { "tool": "cheetah-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Preloader V6", "updated": "2026-12-26" },
+      { "tool": "tfm-tool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "Transsion Direct", "updated": "2026-12-25" },
+      { "tool": "nck-box", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "NCK MTK Module", "updated": "2026-12-20" },
+      { "tool": "avenger-box", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "Avenger MTK", "updated": "2026-12-19" }
+    ]
+  },
+  {
+    "id": "infinix-note-40-pro",
+    "brand": "Infinix",
+    "model": "Note 40 Pro 5G",
+    "codes": ["X6851", "X6851B"],
+    "cpu": "MediaTek Dimensity 7020",
+    "chipsetFamily": "MediaTek",
+    "android": "XOS 14 / 15",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "Transsion Preloader 2026", "updated": "2026-12-27" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-26" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "BROM Direct", "updated": "2026-12-26" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset", "IMEI"], "bit": "-", "method": "Transsion V6", "updated": "2026-12-25" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Preloader One-Click", "updated": "2026-12-26" }
+    ]
+  },
+  {
+    "id": "itel-a70",
+    "brand": "Itel",
+    "model": "A70",
+    "codes": ["A665L"],
+    "cpu": "Unisoc T603",
+    "chipsetFamily": "Unisoc",
+    "android": "Android 13 Go / 14",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "SPD Diag / Flash Mode", "updated": "2026-12-25" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset", "MDM"], "bit": "-", "method": "Unisoc Diag One-Click", "updated": "2026-12-26" },
+      { "tool": "hydra-tool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "SPD Module", "updated": "2026-12-25" },
+      { "tool": "umt", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "UMTv2 SPD", "updated": "2026-12-24" },
+      { "tool": "tft-unlock", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "SPD Diag", "updated": "2026-12-25" },
+      { "tool": "android-utility", "source": "channel", "ops": ["FRP", "Reset"], "bit": "-", "method": "Unisoc Force Boot", "updated": "2026-12-26" },
+      { "tool": "celltool", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "SPD Direct", "updated": "2026-12-20" }
+    ]
+  },
+  {
+    "id": "google-pixel-8",
+    "brand": "Google",
+    "model": "Pixel 8",
+    "codes": ["GKWS6", "G9BQD", "GZPF0"],
+    "cpu": "Google Tensor G3",
+    "chipsetFamily": "Other",
+    "android": "Android 14 / 15 / 16",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP"], "bit": "-", "method": "Fastboot / ADB Bypass", "updated": "2026-12-26" },
+      { "tool": "chimera-tool", "source": "list", "ops": ["FRP", "Flash"], "bit": "-", "method": "Fastboot Direct", "updated": "2026-12-25" },
+      { "tool": "griffin-unlocker", "source": "changelog", "ops": ["FRP", "MDM"], "bit": "-", "method": "ADB / Pixel Tool", "updated": "2026-12-26" },
+      { "tool": "halabtech-tool", "source": "changelog", "ops": ["FRP", "ADB"], "bit": "-", "method": "ADB Helper", "updated": "2026-12-22" }
+    ]
+  },
+  {
+    "id": "honor-x9b",
+    "brand": "Honor",
+    "model": "X9b 5G",
+    "codes": ["ALI-NX1", "ALI-NX3"],
+    "cpu": "Snapdragon 6 Gen 1",
+    "chipsetFamily": "Qualcomm",
+    "android": "MagicOS 8 / 9",
+    "trending": false,
+    "support": [
+      { "tool": "sigmakey", "source": "list", "ops": ["FRP", "Huawei ID", "Flash"], "bit": "-", "method": "EDL 9008 Test Point", "updated": "2026-12-24" },
+      { "tool": "eft-pro", "source": "changelog", "ops": ["FRP", "Huawei ID"], "bit": "-", "method": "Qualcomm EDL", "updated": "2026-12-24" },
+      { "tool": "dtpro-tool", "source": "list", "ops": ["FRP", "Huawei ID", "Flash"], "bit": "-", "method": "Server Key", "updated": "2026-12-21" },
+      { "tool": "hw-key", "source": "list", "ops": ["FRP", "Huawei ID"], "bit": "-", "method": "EDL Key Server", "updated": "2026-12-21" },
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "EDL 9008", "updated": "2026-12-26" }
+    ]
+  },
+  {
+    "id": "huawei-nova-12s",
+    "brand": "Huawei",
+    "model": "Nova 12s",
+    "codes": ["FOA-LX9"],
+    "cpu": "Snapdragon 778G 4G",
+    "chipsetFamily": "Qualcomm",
+    "android": "EMUI 14",
+    "trending": false,
+    "support": [
+      { "tool": "sigmakey", "source": "list", "ops": ["FRP", "Huawei ID", "Flash"], "bit": "-", "method": "EDL 9008 TP", "updated": "2026-12-24" },
+      { "tool": "hw-key", "source": "list", "ops": ["FRP", "Huawei ID"], "bit": "-", "method": "Direct Server", "updated": "2026-12-21" },
+      { "tool": "octoplus", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "EDL Test Point", "updated": "2026-12-23" },
+      { "tool": "dtpro-tool", "source": "list", "ops": ["FRP", "Huawei ID"], "bit": "-", "method": "Direct Auth", "updated": "2026-12-21" },
+      { "tool": "chimera-tool", "source": "list", "ops": ["FRP", "Flash"], "bit": "-", "method": "USB COM 1.0 / EDL", "updated": "2026-12-25" }
+    ]
+  },
+  {
+    "id": "nokia-g42-5g",
+    "brand": "Nokia",
+    "model": "G42 5G",
+    "codes": ["TA-1581", "TA-1586"],
+    "cpu": "Snapdragon 480+",
+    "chipsetFamily": "Qualcomm",
+    "android": "Android 13 / 14 / 15",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "EDL 9008", "updated": "2026-12-25" },
+      { "tool": "hydra-tool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "Qualcomm EDL", "updated": "2026-12-25" },
+      { "tool": "umt", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "QcFire", "updated": "2026-12-23" },
+      { "tool": "tmt-pro", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "EDL Direct", "updated": "2026-12-22" }
+    ]
+  },
+  {
+    "id": "nothing-phone-2a",
+    "brand": "Nothing",
+    "model": "Phone (2a)",
+    "codes": ["A142"],
+    "cpu": "MediaTek Dimensity 7200 Pro",
+    "chipsetFamily": "MediaTek",
+    "android": "Nothing OS 2.6 / 3.0",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "MTK Preloader V6", "updated": "2026-12-26" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "MTK Direct", "updated": "2026-12-25" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "BROM / Preloader", "updated": "2026-12-25" },
+      { "tool": "lazyloader", "source": "channel", "ops": ["FRP", "Reset"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-23" }
+    ]
+  },
+  {
+    "id": "iqoo-z9x-5g",
+    "brand": "iQOO",
+    "model": "Z9x 5G",
+    "codes": ["I2219", "V2353A"],
+    "cpu": "Snapdragon 6 Gen 1",
+    "chipsetFamily": "Qualcomm",
+    "android": "FuntouchOS 14 / 15",
+    "trending": false,
+    "support": [
+      { "tool": "amt", "source": "changelog", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "Vivo EDL 9008 Auth", "updated": "2026-12-27" },
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "EDL 9008 Loader", "updated": "2026-12-26" },
+      { "tool": "tfm-tool", "source": "list", "ops": ["FRP", "Reset", "Demo"], "bit": "-", "method": "Qualcomm EDL", "updated": "2026-12-26" },
+      { "tool": "tsm-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "EDL Direct", "updated": "2026-12-25" }
+    ]
+  },
+  {
+    "id": "lava-blaze-5g",
+    "brand": "Lava",
+    "model": "Blaze 5G",
+    "codes": ["LXX503"],
+    "cpu": "MediaTek Dimensity 700",
+    "chipsetFamily": "MediaTek",
+    "android": "Android 12 / 13 / 14",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "MTK BROM Direct", "updated": "2026-12-24" },
+      { "tool": "umt", "source": "changelog", "ops": ["FRP", "Reset", "IMEI"], "bit": "-", "method": "UMTv2 MTK", "updated": "2026-12-23" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "BROM One-Click", "updated": "2026-12-22" },
+      { "tool": "android-utility", "source": "channel", "ops": ["FRP", "Reset"], "bit": "-", "method": "Free MTK Meta", "updated": "2026-12-25" }
+    ]
+  },
+  {
+    "id": "poco-x6-pro",
+    "brand": "POCO",
+    "model": "X6 Pro 5G",
+    "codes": ["2311DRK48G", "2311DRK48I"],
+    "cpu": "MediaTek Dimensity 8300 Ultra",
+    "chipsetFamily": "MediaTek",
+    "android": "HyperOS 1 / 2",
+    "trending": true,
+    "support": [
+      { "tool": "unlocktool", "source": "changelog", "ops": ["FRP", "Reset", "Mi Account"], "bit": "-", "method": "MTK V6 Auth / Sideload", "updated": "2026-12-27" },
+      { "tool": "dft-pro", "source": "changelog", "ops": ["FRP", "Reset", "Mi Account"], "bit": "-", "method": "Preloader Auth", "updated": "2026-12-26" },
+      { "tool": "amt", "source": "list", "ops": ["FRP", "Reset", "Mi Account"], "bit": "-", "method": "Sideload / Server", "updated": "2026-12-27" },
+      { "tool": "pandora", "source": "changelog", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "BROM Direct", "updated": "2026-12-26" },
+      { "tool": "fenix-tool", "source": "list", "ops": ["FRP", "Mi Account"], "bit": "-", "method": "Server Auth", "updated": "2026-12-24" }
+    ]
+  },
+  {
+    "id": "zte-blade-a54",
+    "brand": "ZTE",
+    "model": "Blade A54",
+    "codes": ["Z2350", "P963F60"],
+    "cpu": "Unisoc SC9863A",
+    "chipsetFamily": "Unisoc",
+    "android": "Android 13 / 14",
+    "trending": false,
+    "support": [
+      { "tool": "unlocktool", "source": "list", "ops": ["FRP", "Reset", "Flash"], "bit": "-", "method": "SPD Flash Mode", "updated": "2026-12-24" },
+      { "tool": "hydra-tool", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "Unisoc Diag", "updated": "2026-12-25" },
+      { "tool": "umt", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "UMTv2 SPD", "updated": "2026-12-23" },
+      { "tool": "tr-tools-pro", "source": "list", "ops": ["FRP", "Reset"], "bit": "-", "method": "SPD One-Click", "updated": "2026-12-24" },
+      { "tool": "mrt-key", "source": "changelog", "ops": ["FRP", "Reset"], "bit": "-", "method": "Legacy SPD", "updated": "2026-11-12" }
+    ]
+  }
+]
