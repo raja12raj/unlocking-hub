@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNLOCKING HUB — Ad-Free GSM &amp; FRP Tool Support Tracker</title>
+  <meta name="description" content="UNLOCKING HUB: Find which GSM / FRP tool supports your phone model. Tracks 36+ market tools with automated changelog updates, remote unlocking services, and zero ads." />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="logoLink">
+        <img src="assets/logo.jpg" alt="UNLOCKING HUB logo" class="brand-logo-img" />
+        <span>UNLOCKING HUB</span>
+        <span class="adfree-pill">AD-FREE</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary navigation">
+        <button class="nav-btn active" data-scroll="top">Models</button>
+        <button class="nav-btn" data-scroll="updatesSection">Updates</button>
+        <button class="nav-btn" data-scroll="remoteSection">Remote Service</button>
+        <button class="nav-btn" data-scroll="brandsSection">Brands</button>
+        <button class="nav-btn" data-scroll="toolsSection">All Tools (36)</button>
+        <button class="nav-btn" id="openStatusBtn">Sources</button>
+        <a class="wa-btn" href="https://chat.whatsapp.com/KVNgCD9lpkC0eM6YGBSpfa?s=cl&p=i&iam=2" target="_blank" rel="noopener">WhatsApp Channel</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:8px;">
+        <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark theme" aria-label="Toggle theme">☀</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" title="Menu" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- Hero Search -->
+    <section class="hero">
+      <h1>Find which FRP tool supports your model</h1>
+      <p>Search by model name, model code, brand, or chipset across all major GSM &amp; FRP tools in the market — automatically updated from official changelogs.</p>
+
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="muted" aria-hidden="true">⌕</span>
+          <input
+            type="text"
+            id="modelSearch"
+            class="search-input"
+            placeholder="Model name ya code (e.g. A15 5G, SM-A156B, V2315)"
+            autocomplete="off"
+          />
+          <button class="btn-primary" id="searchBtn">Check</button>
+        </div>
+        <div class="suggestions" id="suggestions" hidden></div>
+      </div>
+
+      <div class="quick-hints" id="quickHints"></div>
+    </section>
+
+    <!-- Live Stats -->
+    <section class="stats-grid" aria-label="Database statistics">
+      <div class="stat-card">
+        <div class="stat-value" id="statModels">0</div>
+        <div class="stat-label">phone models tracked</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="statTools">0</div>
+        <div class="stat-label">market tools checked</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="statBrands">0</div>
+        <div class="stat-label">brands covered</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="statUpdated">-</div>
+        <div class="stat-label">auto-sync every 6h</div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Channel Banner -->
+    <section class="wa-banner" aria-label="WhatsApp Channel">
+      <div class="wa-banner-left">
+        <img src="assets/logo.jpg" alt="UNLOCKING HUB" class="wa-banner-logo" />
+        <div>
+          <strong style="font-size:1.02rem;display:block;">UNLOCKING HUB WhatsApp Channel join karo</strong>
+          <span class="muted small">Naye FRP tool updates, files, latest patches &amp; remote unlocking support seedha WhatsApp par.</span>
+        </div>
+      </div>
+      <a class="wa-btn" href="https://chat.whatsapp.com/KVNgCD9lpkC0eM6YGBSpfa?s=cl&p=i&iam=2" target="_blank" rel="noopener">Join WhatsApp ↗</a>
+    </section>
+
+    <!-- Remote Service -->
+    <section class="section" id="remoteSection">
+      <div class="section-head">
+        <div>
+          <h2>Remote Unlocking Service</h2>
+          <div class="muted small">Fast online support via UltraViewer / TeamViewer / USB Redirector — trusted technician service</div>
+        </div>
+        <span class="badge badge-green">● Online Support Available</span>
+      </div>
+
+      <div class="remote-grid">
+        <article class="remote-card">
+          <div class="remote-icon">🔓</div>
+          <h3 class="card-title">FRP Bypass (All Brands)</h3>
+          <div class="muted small">Samsung (All BIT / Android 14-15), Xiaomi HyperOS, Vivo, Oppo, Realme, Tecno, Infinix, Motorola, Pixel.</div>
+        </article>
+        <article class="remote-card">
+          <div class="remote-icon">🛡</div>
+          <h3 class="card-title">MDM / KG / PayJoy Remove</h3>
+          <div class="muted small">Samsung Knox Guard (KG), Tecno / Infinix Anti-Crack, Motorola &amp; Itel MDM remote unlock.</div>
+        </article>
+        <article class="remote-card">
+          <div class="remote-icon">👤</div>
+          <h3 class="card-title">Mi Account &amp; Huawei ID</h3>
+          <div class="muted small">Xiaomi MIUI / HyperOS Mi Account bypass/clean &amp; Honor / Huawei ID online removal.</div>
+        </article>
+        <article class="remote-card">
+          <div class="remote-icon">⚡</div>
+          <h3 class="card-title">Flashing &amp; Dead Boot Repair</h3>
+          <div class="muted small">Stock firmware flashing, logo hang fix, EDL / Preloader auth &amp; unbrick support.</div>
+        </article>
+        <article class="remote-card">
+          <div class="remote-icon">📶</div>
+          <h3 class="card-title">Network &amp; Carrier Unlock</h3>
+          <div class="muted small">Samsung, Motorola &amp; Qualcomm carrier / region unlock via official server credits.</div>
+        </article>
+        <article class="remote-card">
+          <div class="remote-icon">🔑</div>
+          <h3 class="card-title">Tool Rent &amp; Activation</h3>
+          <div class="muted small">UnlockTool, TSM, AMT, Chimera, Cheetah, Pandora &amp; DFT Pro instant activation / credits.</div>
+        </article>
+      </div>
+
+      <div class="remote-cta">
+        <div>
+          <strong style="display:block;margin-bottom:2px;">Remote service book karni hai?</strong>
+          <span class="muted small">WhatsApp channel par join karein, model number + screenshot bhejein — instant reply &amp; best rate.</span>
+        </div>
+        <a class="wa-btn" href="https://chat.whatsapp.com/KVNgCD9lpkC0eM6YGBSpfa?s=cl&p=i&iam=2" target="_blank" rel="noopener">Book on WhatsApp ↗</a>
+      </div>
+    </section>
+
+    <!-- Recent Updates -->
+    <section class="section" id="updatesSection">
+      <div class="section-head">
+        <div>
+          <h2>Naye updates (Recent changelogs)</h2>
+          <div class="muted small">Latest FRP, Reset, MDM, KG &amp; security patch updates</div>
+        </div>
+        <button class="btn-ghost" id="viewAllUpdatesBtn">View all updates</button>
+      </div>
+      <div class="pill-row" id="updateFilterPills"></div>
+      <div class="grid-3" id="updatesGrid"></div>
+    </section>
+
+    <!-- Trending Models -->
+    <section class="section" id="trendingSection">
+      <div class="section-head">
+        <div>
+          <h2>Trending models</h2>
+          <div class="muted small">Most searched FRP &amp; unlock models</div>
+        </div>
+      </div>
+      <div class="grid-4" id="trendingGrid"></div>
+    </section>
+
+    <!-- Browse by Brand -->
+    <section class="section" id="brandsSection">
+      <div class="section-head">
+        <div>
+          <h2>Browse by brand</h2>
+          <div class="muted small">Click any brand to see supported models and working tools</div>
+        </div>
+        <button class="btn-ghost" id="clearBrandBtn" hidden>Clear brand filter</button>
+      </div>
+      <div class="pill-row" id="brandsPills"></div>
+      <div class="grid-3" id="modelsGrid"></div>
+    </section>
+
+    <!-- All Market Tools -->
+    <section class="section" id="toolsSection">
+      <div class="section-head">
+        <div>
+          <h2>All GSM &amp; FRP tools in the market</h2>
+          <div class="muted small">Paid licenses, dongles, boxes, server credits &amp; free utilities</div>
+        </div>
+      </div>
+
+      <div class="tool-search-row">
+        <input type="text" id="toolSearch" class="inline-input" placeholder="Search tool name, chipset (MTK, Qualcomm, Exynos, Unisoc), or feature..." />
+      </div>
+      <div class="pill-row" id="tierPills"></div>
+      <div class="grid-3" id="toolsGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p style="margin:0 0 8px;"><strong>UNLOCKING HUB</strong> — 100% Ad-Free, Auto-Updating GSM/FRP Tool Tracker &amp; Remote Unlocking Service.</p>
+      <p style="margin:0 0 8px;"><a href="https://chat.whatsapp.com/KVNgCD9lpkC0eM6YGBSpfa?s=cl&p=i&iam=2" target="_blank" rel="noopener" style="color:#22c55e;font-weight:700;">Join UNLOCKING HUB on WhatsApp ↗</a></p>
+      <p style="margin:0;" id="disclaimerText"></p>
+    </div>
+  </footer>
+
+  <!-- Shared Modal -->
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h3 id="modalTitle">Details</h3>
+          <div class="muted small" id="modalSubtitle"></div>
+        </div>
+        <button class="icon-btn" id="closeModalBtn" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Zero-CORS offline bundle (also auto-updated by scripts/updater.py) -->
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
